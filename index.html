@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music player</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/d396104de6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="music-player">
+      <div class="nav">
+        <div class="circle">
+          <i class="fa-solid fa-arrow-left"></i>
+        </div>
+        <div class="circle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+      <div class="banner">
+        <img src="./468-thumbnail.png" alt="song banner">
+      </div>
+      <div class="music-content">
+        <h1 class="title">Despacito</h1>
+        <p class="desc">Luis Fonsi ft. Puerto Rican</p>
+      </div>
+      <audio id="song">
+        <source src="./NEFFEX - Go!  [Copyright-Free] No.147.mp3" type="audio/mpeg">
+      </audio>
+      <input type="range" value="0"  class="progress">
+
+      <div class="controls">
+        <div>
+          <i class="fa-solid fa-backward"></i>
+        </div>
+        <div onclick="playPause()">
+          <i class="fa-solid fa-play" id="ctrlIcon"></i>
+        </div>
+        <div>
+          <i class="fa-solid fa-forward"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
